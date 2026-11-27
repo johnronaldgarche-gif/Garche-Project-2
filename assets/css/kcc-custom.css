@@ -318,7 +318,7 @@ figure {
   margin-bottom: 25px;
   color: var(--white);
   font-family: var(--serif);
-  font-size: clamp(44px, 5.3vw, 72px);
+  font-size: clamp(44px, 4.6vw, 64px);
   font-weight: 400;
   letter-spacing: -0.05em;
   line-height: 1.02;
